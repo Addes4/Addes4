@@ -1,10 +1,5 @@
-### Education
-Last year Bachelor of Science student in Engineering Mathematics at KTH.
-
----
-
-### Interests
-Broadly interested in mathematical problem solving. 
+### Profile
+Final-year BSc student in Engineering Mathematics at KTH, Stockholm, interested in machine learning, AI safety and biology.
 
 ---
 
