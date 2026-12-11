@@ -1,5 +1,5 @@
 ### Profile
-Final-year BSc student in Engineering Mathematics at KTH, Stockholm, interested in machine learning, AI safety and biology.
+BSc student in Engineering Mathematics at KTH, Stockholm, interested in machine learning, AI safety and biology.
 
 ---
 
